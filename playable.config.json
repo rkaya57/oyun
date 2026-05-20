@@ -1,0 +1,19 @@
+{
+  "name": "Loop Rush",
+  "version": "0.4.0",
+  "entry": "index.html",
+  "orientation": "any",
+  "networkRequired": false,
+  "input": ["touch", "keyboard"],
+  "assets": [
+    "index.html",
+    "styles.css",
+    "game.js",
+    "manifest.webmanifest"
+  ],
+  "notes": [
+    "No external runtime dependencies.",
+    "Daily seed and best score are stored locally.",
+    "YouTube Playables SDK hooks can be added once publisher access/docs are available."
+  ]
+}

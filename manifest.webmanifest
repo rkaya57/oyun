@@ -1,0 +1,11 @@
+{
+  "name": "Loop Rush",
+  "short_name": "Loop Rush",
+  "description": "A fast one-touch daily challenge game for lightweight playable surfaces.",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "background_color": "#151713",
+  "theme_color": "#151713",
+  "orientation": "any",
+  "categories": ["games", "entertainment"]
+}
